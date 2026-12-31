@@ -17,12 +17,12 @@ I build coding agents in Rust and Blood. Lately I’ve been exploring how much a
 
 ## Reusable Blood packages
 
-- 📜 **[skillmd](https://github.com/magimetal/magi-code-blood/tree/main/packages/skillmd)** — Scan directories for `SKILL.md` files and read each skill’s name, description and source path without running any commands.
-- 🪵 **[proctail](https://github.com/magimetal/magi-code-blood/tree/main/packages/proctail)** — Keep the last part of a command’s output even if it times out or you cancel it.
+- 📜 **[blood-skillmd](https://github.com/magimetal/blood-skillmd)** — Scan directories for `SKILL.md` files and read each skill’s name, description and source path without running any commands.
+- 🪵 **[blood-proctail](https://github.com/magimetal/blood-proctail)** — Keep the last part of a command’s output even if it times out or you cancel it.
 - 🦇 **[markula](https://github.com/magimetal/markula/tree/main/packages/markula)** — Extract Markdown and page metadata from HTML entirely in memory with `caps: []`. [Install and run the example](https://github.com/magimetal/markula/tree/main/packages/markula#install)
-- ⚡ **[codemode](https://github.com/magimetal/magi-code-blood/tree/main/packages/codemode)** — Run JavaScript in a child process and expose functions from your app.
-- 🔌 **[codex](https://github.com/magimetal/magi-code-blood/tree/main/packages/codex)** — Sign in with ChatGPT and stream Codex replies.
-- 🩸 **[gore](https://github.com/magimetal/magi-code-blood/tree/main/packages/gore)** — Render the blood simulation from Blood Edition into RGBA pixels.
+- ⚡ **[blood-codemode](https://github.com/magimetal/blood-codemode)** — Run JavaScript in a child process and expose functions from your app.
+- 🔌 **[blood-codex](https://github.com/magimetal/blood-codex)** — Sign in with ChatGPT and stream Codex replies.
+- 🩸 **[blood-gore](https://github.com/magimetal/blood-gore)** — Render the blood simulation from Blood Edition into RGBA pixels.
 
 ## After hours
 
